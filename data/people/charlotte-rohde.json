@@ -1,0 +1,54 @@
+{
+  "id": "rtd-p-000264",
+  "slug": "charlotte-rohde",
+  "name": {
+    "preferred": "Charlotte Rohde",
+    "alternates": []
+  },
+  "roles": [
+    "type designer",
+    "artist"
+  ],
+  "sources": [
+    {
+      "url": "https://www.charlotterohde.de/",
+      "title": "About"
+    },
+    {
+      "url": "https://www.itsnicethat.com/articles/charlotte-rohde-oficia-mono-typography-graphic-design-project-190826",
+      "title": "Charlotte Rohde’s new typeface has heart-dotted i’s and a plan to overwrite problematic men"
+    },
+    {
+      "url": "https://unfair.nl/charlotterohde/",
+      "title": "Charlotte Rohde"
+    },
+    {
+      "url": "https://bpando.org/2026/02/10/kanal-brussels-museum-branding-by-base/",
+      "title": "Kanal by Base Design"
+    }
+  ],
+  "record_status": "active",
+  "superseded_by": null,
+  "birth_year": "1992",
+  "countries": [
+    "Germany"
+  ],
+  "scripts": [
+    "Latin"
+  ],
+  "bio": "Berlin-based artist exploring language through typefaces, typography, text, installations and performance, with interests in femininity, post-structuralism and pop culture.",
+  "external_ids": {
+    "wikidata_qid": "Q125846276"
+  },
+  "verification_status": "needs_verification",
+  "contributed_by": [
+    {
+      "name": "Joey Kentin",
+      "username": "JhowieNitnek",
+      "type": "individual",
+      "url": "https://github.com/JhowieNitnek"
+    }
+  ],
+  "created_at": "2026-11-30",
+  "updated_at": "2026-11-30"
+}
